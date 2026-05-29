@@ -1,0 +1,60 @@
+﻿{% extends "recipes/base.html" %}
+
+{% block title %}Политика конфиденциальности — ваши данные в безопасности{% endblock %}
+
+{% block content %}
+<div class="recipe-area">
+    <h1 style="font-size: 36px;">🔒 Политика конфиденциальности</h1>
+    <p style="color: #666; margin-bottom: 32px;">Обновлено: 27 мая 2026 года</p>
+
+    <div style="background: #f9f9f9; border-radius: 24px; padding: 24px; margin-bottom: 32px;">
+        <h2 style="font-size: 24px; margin-bottom: 16px;">📌 Что мы не собираем</h2>
+        <ul style="margin-left: 20px; font-size: 16px; line-height: 1.6;">
+            <li>❌ Имя, фамилию, отчество</li>
+            <li>❌ Адрес, телефон, email</li>
+            <li>❌ IP-адрес</li>
+            <li>❌ Геолокацию</li>
+            <li>❌ Файлы cookies (у нас их просто нет)</li>
+        </ul>
+    </div>
+
+    <div style="background: #fef2e6; border-radius: 24px; padding: 24px; margin-bottom: 32px;">
+        <h2 style="font-size: 24px; margin-bottom: 16px;">📨 Отзывы и обратная связь</h2>
+        <p style="font-size: 16px; line-height: 1.5; margin-bottom: 16px;">Когда вы оставляете отзыв после приготовления:</p>
+        <ul style="margin-left: 20px; font-size: 16px; line-height: 1.6;">
+            <li>✅ Отзыв отправляется <strong>анонимно</strong></li>
+            <li>✅ Мы не видим ваше имя, телефон или email</li>
+            <li>✅ Сообщение приходит в Telegram и <strong>удаляется после прочтения</strong></li>
+            <li>✅ Никакие данные не хранятся на сервере</li>
+        </ul>
+    </div>
+
+    <div style="background: #e8f5e9; border-radius: 24px; padding: 24px; margin-bottom: 32px;">
+        <h2 style="font-size: 24px; margin-bottom: 16px;">🛡️ Ваша безопасность</h2>
+        <ul style="margin-left: 20px; font-size: 16px; line-height: 1.6;">
+            <li>Сайт не запрашивает регистрацию</li>
+            <li>Нет личных кабинетов</li>
+            <li>Нет подписок на рассылки (если вы не оставили email сами — но у нас нет таких форм)</li>
+            <li>Все данные, которые вы вводите в поле отзыва, вы отправляете добровольно и обязуетесь не указывать личную информацию</li>
+        </ul>
+    </div>
+
+    <div style="background: #e3f2fd; border-radius: 24px; padding: 24px; margin-bottom: 32px;">
+        <h2 style="font-size: 24px; margin-bottom: 16px;">📧 Контакты</h2>
+        <p style="font-size: 16px; line-height: 1.5;">Если у вас есть вопросы или предложения — вы можете написать нам через отзывы на сайте. Ваше сообщение будет анонимным, но мы его прочитаем и учтём.</p>
+        <p style="font-size: 14px; color: #666; margin-top: 16px;">✉️ Для срочных вопросов: (прямой связи пока нет, но мы работаем над этим)</p>
+    </div>
+
+    <div style="background: #f1f8e9; border-radius: 24px; padding: 24px; margin-bottom: 32px;">
+        <h2 style="font-size: 24px; margin-bottom: 16px;">⚖️ Ваше согласие</h2>
+        <p style="font-size: 16px; line-height: 1.5;">Используя наш сайт и отправляя отзывы, вы подтверждаете, что:</p>
+        <ul style="margin-left: 20px; font-size: 16px; line-height: 1.6;">
+            <li>Вам больше 14 лет</li>
+            <li>Вы не будете отправлять угрозы, спам или незаконный контент</li>
+            <li>Вы соглашаетесь с тем, что отзывы анонимны и не содержат личных данных</li>
+        </ul>
+    </div>
+
+    <a href="{% url 'index' %}" style="background: #e67e22; color: white; padding: 10px 24px; border-radius: 40px; text-decoration: none; display: inline-block; margin-top: 20px;">← Вернуться на главную</a>
+</div>
+{% endblock %}
